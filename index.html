@@ -42,7 +42,7 @@
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-K9CZFC12X9"></script>
     <script>
-        window.dataLayer = window.dataLayer || [];
+        if(location.hostname==='localhost')window['ga-disable-G-K9CZFC12X9']=true;window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
 
